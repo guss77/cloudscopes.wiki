@@ -46,3 +46,18 @@ This should result in the following metrics:
 
 The configuration key for the metrics configuration directory should not be `configdir` since this is unspecific. I propose `metric_definition_dir`.
 Also the default configuration should be split up into the system and the metrics part, putting the metrics part into the `metric_definition_dir`.
+
+To ensure uniqueness of metric names within a name-space I propose to move the configuration from an array to a hash:
+```yaml
+System:
+  - name: Memory Usage
+    unit: Count
+    value: …
+```
+would become
+```yaml
+System:
+  Memory Usage:
+    unit: Count
+    value: …
+```
