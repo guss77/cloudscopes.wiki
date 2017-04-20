@@ -1,3 +1,3 @@
 ## Development
 
-[Planned features](PlannedFeatures)
+* [[Configuration]]
