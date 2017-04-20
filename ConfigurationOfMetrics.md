@@ -1,6 +1,5 @@
 ## Idea
-
-#1 suggests easier configuration by multiple config files in one directory.
+[#1](/guss77/cloudscopes/issues/1) suggests easier configuration by multiple config files in one directory.
 
 Currently the configuration may consist of several files but these have to be specified as command line arguments.
 Alternatively one can put the configuration via `STDIN`.
