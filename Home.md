@@ -1,3 +1,5 @@
 ## Development
 
-* [[Configuration]]
+* Configuration
+  * [[ConfigurationOfMetrics]]
+  * [[BasicConfiguration]]
