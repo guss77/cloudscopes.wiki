@@ -1,3 +1,5 @@
+## Idea
+
 #1 suggests easier configuration by multiple config files in one directory.
 
 Currently the configuration may consist of several files but these have to be specified as command line arguments.
@@ -9,7 +11,8 @@ The configuration of metrics should be possible per several files in a configure
 The restriction to metrics is due to the fact that id doesn't make sense to spread system wide settings over multiple files.
 Also the merging should be done on the name-space level. Thus it won't be possible to remove configured metrics from other files but to extend the name-space.
 
-An example:
+
+## Example
 
 metrics1.yaml
 ```yaml
@@ -38,6 +41,9 @@ This should result in the following metrics:
   * Pending IO
 * Queues
   * Pending Resque Items
+
+
+## Additional
 
 The configuration key for the metrics configuration directory should not be `configdir` since this is unspecific. I propose `metric_definition_dir`.
 Also the default configuration should be split up into the system and the metrics part, putting the metrics part into the `metric_definition_dir`.
