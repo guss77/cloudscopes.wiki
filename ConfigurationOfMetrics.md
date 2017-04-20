@@ -38,3 +38,5 @@ This should result in the following metrics:
 * Queues
   * Pending Resque Items
 
+The configuration key for the metrics configuration directory should not be `configdir` since this is unspecific. I propose `metric_definition_dir`.
+Also the default configuration should be split up into the system and the metrics part, putting the metrics part into the `metric_definition_dir`.
