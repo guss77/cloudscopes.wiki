@@ -10,6 +10,7 @@ The restriction to metrics is due to the fact that id doesn't make sense to spre
 Also the merging should be done on the name-space level. Thus it won't be possible to remove configured metrics from other files but to extend the name-space.
 
 An example:
+
 metrics1.yaml
 ```yaml
 System:
